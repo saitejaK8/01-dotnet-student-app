@@ -1,0 +1,51 @@
+@* Views/Home/About.cshtml *@
+@* This is the ABOUT PAGE — simple info page, no data from controller needed *@
+
+@{
+    ViewData["Title"] = "About";
+}
+
+<div class="text-center mt-5">
+    <h1>📖 About This App</h1>
+    <hr />
+    <p class="lead">
+        This <strong>Student Management App</strong> is a demo project built to learn
+        real-world DevOps practices on Microsoft Azure.
+    </p>
+</div>
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="card mb-3">
+                <div class="card-header bg-primary text-white">
+                    🗺️ DevOps Learning Roadmap
+                </div>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">✅ Phase 1 — .NET Web App (You are here)</li>
+                    <li class="list-group-item">⏳ Phase 2 — Dockerize the App</li>
+                    <li class="list-group-item">⏳ Phase 3 — CI/CD with GitHub Actions</li>
+                    <li class="list-group-item">⏳ Phase 4 — Terraform Infrastructure</li>
+                    <li class="list-group-item">⏳ Phase 5 — Deploy to AKS</li>
+                    <li class="list-group-item">⏳ Phase 6 — Monitoring & Alerts</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="card-header bg-dark text-white">
+                    👨‍💻 Built By
+                </div>
+                <div class="card-body">
+                    <p><strong>Saiteja Kodamanchili</strong></p>
+                    <p>Senior Azure DevOps Engineer | AZ-400 Certified</p>
+                    <a href="https://linkedin.com/in/saitejakodamanchili-b1650421b"
+                       target="_blank" class="btn btn-outline-primary btn-sm">
+                        LinkedIn Profile
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
